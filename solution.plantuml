@@ -51,4 +51,3 @@ package bowling {
   Tour --> "0..1 #suivant" Tour
   Tour <|-- DernierTour
 }
-@enduml
