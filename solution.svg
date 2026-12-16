@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="795px" preserveAspectRatio="none" style="width:420px;height:795px;" version="1.1" viewBox="0 0 420 795" width="420px" zoomAndPan="magnify"><defs><filter height="300%" id="f1x826c5ssx1q" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[462c1828b0571b69f6357078637bf54b]
+cluster bowling--><polygon fill="#FFFFFF" filter="url(#f1x826c5ssx1q)" points="22,24,84,24,91,46.9395,378,46.9395,378,783,22,783,22,24" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="91" y1="46.9395" y2="46.9395"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="56" x="26" y="39.5625">bowling</text><!--MD5=[f13a5b534366e3917ce41f6a9d8006bd]
+class PartieMonoJoueur--><rect fill="#FEFECE" filter="url(#f1x826c5ssx1q)" height="119.8574" id="PartieMonoJoueur" style="stroke: #A80036; stroke-width: 1.5;" width="323" x="38.5" y="59"/><ellipse cx="142.75" cy="75" fill="#ADD1B2" rx="11" ry="11" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M145.7188,80.6406 Q145.1406,80.9375 144.5,81.0781 Q143.8594,81.2344 143.1563,81.2344 Q140.6563,81.2344 139.3281,79.5938 Q138.0156,77.9375 138.0156,74.8125 Q138.0156,71.6875 139.3281,70.0313 Q140.6563,68.375 143.1563,68.375 Q143.8594,68.375 144.5,68.5313 Q145.1563,68.6875 145.7188,68.9844 L145.7188,71.7031 Q145.0938,71.125 144.5,70.8594 Q143.9063,70.5781 143.2813,70.5781 Q141.9375,70.5781 141.25,71.6563 Q140.5625,72.7188 140.5625,74.8125 Q140.5625,76.9063 141.25,77.9844 Q141.9375,79.0469 143.2813,79.0469 Q143.9063,79.0469 144.5,78.7813 Q145.0938,78.5 145.7188,77.9219 L145.7188,80.6406 Z "/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="106" x="163.25" y="79.3652">PartieMonoJoueur</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="39.5" x2="360.5" y1="91" y2="91"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="113" x="44.5" y="105.6563">+PartieMonoJoueur()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="311" x="44.5" y="118.9658">+enregistreLancer(nombreDeQuillesAbattues: int): boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="64" x="44.5" y="132.2754">+score(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="129" x="44.5" y="145.585">+estTerminee(): boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="144" x="44.5" y="158.8945">+numeroTourCourant(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="158" x="44.5" y="172.2041">+numeroProchainLancer(): int</text><!--MD5=[81bd20e0381b4631555d588155f2f5a3]
+class Tour--><rect fill="#FEFECE" filter="url(#f1x826c5ssx1q)" height="314.1914" id="Tour" style="stroke: #A80036; stroke-width: 1.5;" width="247" x="76.5" y="239"/><ellipse cx="182.25" cy="255" fill="#ADD1B2" rx="11" ry="11" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M185.2188,260.6406 Q184.6406,260.9375 184,261.0781 Q183.3594,261.2344 182.6563,261.2344 Q180.1563,261.2344 178.8281,259.5938 Q177.5156,257.9375 177.5156,254.8125 Q177.5156,251.6875 178.8281,250.0313 Q180.1563,248.375 182.6563,248.375 Q183.3594,248.375 184,248.5313 Q184.6563,248.6875 185.2188,248.9844 L185.2188,251.7031 Q184.5938,251.125 184,250.8594 Q183.4063,250.5781 182.7813,250.5781 Q181.4375,250.5781 180.75,251.6563 Q180.0625,252.7188 180.0625,254.8125 Q180.0625,256.9063 180.75,257.9844 Q181.4375,259.0469 182.7813,259.0469 Q183.4063,259.0469 184,258.7813 Q184.5938,258.5 185.2188,257.9219 L185.2188,260.6406 Z "/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="27" x="202.75" y="259.3652">Tour</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="77.5" x2="322.5" y1="271" y2="271"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="116" x="82.5" y="285.6563">#NB_QUILLES: int = 10</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="68" x="82.5" y="298.9658">#numero: int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="106" x="82.5" y="312.2754">#boulesLancees: int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="149" x="82.5" y="325.585">#quillesAbattuesLancer1: int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="152" x="82.5" y="338.8945">#quillesAbattuesLancer2: int</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="77.5" x2="322.5" y1="345.5479" y2="345.5479"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="101" x="82.5" y="360.2041">#Tour(numero: int)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="177" x="82.5" y="373.5137">+Tour(numero: int, suivant: Tour)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="94" x="82.5" y="386.8232">+getNumero(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="131" x="82.5" y="400.1328">+getBoulesLancees(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="103" x="82.5" y="413.4424">~getSuivant(): Tour</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="123" x="82.5" y="426.752">+estTermine(): boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="235" x="82.5" y="440.0615">~enregistreLancer(quillesAbattues: int): void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="234" x="82.5" y="453.3711">#memoriseLancer(quillesAbattues: int): void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="109" x="82.5" y="466.6807">#quillesDebout(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="125" x="82.5" y="479.9902">~estUnStrike(): boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="125" x="82.5" y="493.2998">~estUnSpare(): boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="124" x="82.5" y="506.6094">~bonusPourSpare(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="124" x="82.5" y="519.9189">~bonusPourStrike(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="105" x="82.5" y="533.2285">~scoreCumule(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="82.5" y="546.5381">+toString(): String</text><!--MD5=[c61ff0ff1ccbdb33611cc0dd235ff65d]
+class DernierTour--><rect fill="#FEFECE" filter="url(#f1x826c5ssx1q)" height="154.4766" id="DernierTour" style="stroke: #A80036; stroke-width: 1.5;" width="246" x="77" y="613"/><ellipse cx="160.75" cy="629" fill="#ADD1B2" rx="11" ry="11" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M163.7188,634.6406 Q163.1406,634.9375 162.5,635.0781 Q161.8594,635.2344 161.1563,635.2344 Q158.6563,635.2344 157.3281,633.5938 Q156.0156,631.9375 156.0156,628.8125 Q156.0156,625.6875 157.3281,624.0313 Q158.6563,622.375 161.1563,622.375 Q161.8594,622.375 162.5,622.5313 Q163.1563,622.6875 163.7188,622.9844 L163.7188,625.7031 Q163.0938,625.125 162.5,624.8594 Q161.9063,624.5781 161.2813,624.5781 Q159.9375,624.5781 159.25,625.6563 Q158.5625,626.7188 158.5625,628.8125 Q158.5625,630.9063 159.25,631.9844 Q159.9375,633.0469 161.2813,633.0469 Q161.9063,633.0469 162.5,632.7813 Q163.0938,632.5 163.7188,631.9219 L163.7188,634.6406 Z "/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="70" x="181.25" y="633.3652">DernierTour</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="78" x2="322" y1="645" y2="645"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="150" x="83" y="659.6563">-quillesAbattuesLancer3: int</text><line style="stroke: #A80036; stroke-width: 1.5;" x1="78" x2="322" y1="666.3096" y2="666.3096"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="78" x="83" y="680.9658">~DernierTour()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="123" x="83" y="694.2754">+estTermine(): boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="234" x="83" y="707.585">#memoriseLancer(quillesAbattues: int): void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="109" x="83" y="720.8945">#quillesDebout(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="124" x="83" y="734.2041">~bonusPourStrike(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="105" x="83" y="747.5137">~scoreCumule(): int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="83" y="760.8232">+toString(): String</text><!--MD5=[17e41553dda2268e65d71956c4dc2f2c]
+link PartieMonoJoueur to Tour--><path d="M189.29,179.33 C188.33,195.71 187.7,214.31 187.42,233.55 " fill="none" id="PartieMonoJoueur-&gt;Tour" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="187.35,239,191.4526,230.0463,187.4071,234.0003,183.4531,229.9549,187.35,239" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="92" x="92.1426" y="227.6124">1 -premierTour</text><!--MD5=[17e41553dda2268e65d71956c4dc2f2c]
+link PartieMonoJoueur to Tour--><path d="M211.34,179.33 C212.36,195.71 213.02,214.31 213.32,233.55 " fill="none" id="PartieMonoJoueur-&gt;Tour-1" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="213.39,239,217.261,229.9438,213.3186,234.0005,209.2618,230.0581,213.39,239" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="90" x="216.5832" y="227.6124">1 -tourCourant</text><!--MD5=[ec4561f72ce92f164b4823fe206404fe]
+link Tour to Tour--><path d="M323.61,347.9 C344.25,354.63 358.5,370.66 358.5,396 C358.5,419.36 346.39,434.81 328.32,442.35 " fill="none" id="Tour-&gt;Tour" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="323.61,444.1,333.4382,444.7379,328.301,442.3695,330.6694,437.2323,323.61,444.1" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="77" x="331.4622" y="443.6733">0..1 #suivant</text><!--MD5=[bb0184befe7f4164ef83d181faef88a6]
+reverse link Tour to DernierTour--><path d="M200,573.53 C200,587.23 200,600.54 200,612.98 " fill="none" id="Tour&lt;-DernierTour" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="none" points="193,573.26,200,553.26,207,573.26,193,573.26" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[3c2494d885386f4aa34c7a52a74f4275]
+@startuml solution
+skinparam classAttributeIconSize 0
+hide empty members
+
+package bowling {
+  class PartieMonoJoueur {
+    +PartieMonoJoueur()
+    +enregistreLancer(nombreDeQuillesAbattues: int): boolean
+    +score(): int
+    +estTerminee(): boolean
+    +numeroTourCourant(): int
+    +numeroProchainLancer(): int
+  }
+
+  class Tour {
+    #{static} NB_QUILLES: int = 10
+    #numero: int
+    #boulesLancees: int
+    #quillesAbattuesLancer1: int
+    #quillesAbattuesLancer2: int
+    #Tour(numero: int)
+    +Tour(numero: int, suivant: Tour)
+    +getNumero(): int
+    +getBoulesLancees(): int
+    ~getSuivant(): Tour
+    +estTermine(): boolean
+    ~enregistreLancer(quillesAbattues: int): void
+    #memoriseLancer(quillesAbattues: int): void
+    #quillesDebout(): int
+    ~estUnStrike(): boolean
+    ~estUnSpare(): boolean
+    ~bonusPourSpare(): int
+    ~bonusPourStrike(): int
+    ~scoreCumule(): int
+    +toString(): String
+  }
+
+  class DernierTour {
+    -quillesAbattuesLancer3: int
+    ~DernierTour()
+    +estTermine(): boolean
+    #memoriseLancer(quillesAbattues: int): void
+    #quillesDebout(): int
+    ~bonusPourStrike(): int
+    ~scoreCumule(): int
+    +toString(): String
+  }
+
+  PartieMonoJoueur - -> "1 -premierTour" Tour
+  PartieMonoJoueur - -> "1 -tourCourant" Tour
+  Tour - -> "0..1 #suivant" Tour
+  Tour <|- - DernierTour
+}
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 11:22:07 CET 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

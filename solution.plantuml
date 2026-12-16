@@ -1,0 +1,54 @@
+@startuml solution
+skinparam classAttributeIconSize 0
+hide empty members
+
+package bowling {
+  class PartieMonoJoueur {
+    +PartieMonoJoueur()
+    +enregistreLancer(nombreDeQuillesAbattues: int): boolean
+    +score(): int
+    +estTerminee(): boolean
+    +numeroTourCourant(): int
+    +numeroProchainLancer(): int
+  }
+
+  class Tour {
+    #{static} NB_QUILLES: int = 10
+    #numero: int
+    #boulesLancees: int
+    #quillesAbattuesLancer1: int
+    #quillesAbattuesLancer2: int
+    #Tour(numero: int)
+    +Tour(numero: int, suivant: Tour)
+    +getNumero(): int
+    +getBoulesLancees(): int
+    ~getSuivant(): Tour
+    +estTermine(): boolean
+    ~enregistreLancer(quillesAbattues: int): void
+    #memoriseLancer(quillesAbattues: int): void
+    #quillesDebout(): int
+    ~estUnStrike(): boolean
+    ~estUnSpare(): boolean
+    ~bonusPourSpare(): int
+    ~bonusPourStrike(): int
+    ~scoreCumule(): int
+    +toString(): String
+  }
+
+  class DernierTour {
+    -quillesAbattuesLancer3: int
+    ~DernierTour()
+    +estTermine(): boolean
+    #memoriseLancer(quillesAbattues: int): void
+    #quillesDebout(): int
+    ~bonusPourStrike(): int
+    ~scoreCumule(): int
+    +toString(): String
+  }
+
+  PartieMonoJoueur --> "1 -premierTour" Tour
+  PartieMonoJoueur --> "1 -tourCourant" Tour
+  Tour --> "0..1 #suivant" Tour
+  Tour <|-- DernierTour
+}
+@enduml
